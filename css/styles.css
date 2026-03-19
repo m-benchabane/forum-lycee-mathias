@@ -1,0 +1,169 @@
+/* Reset du margin et padding de tous les éléments */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style général du corps */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Style de l'en-tête */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+}
+
+/* Conteneur pour le logo et le nom du site */
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+/* Style du logo */
+.logo {
+    width: 40px;  /* Ajuste la taille du logo */
+    height: auto;
+    margin-right: 10px;
+}
+
+/* Style du nom du site */
+.site-name {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Conteneur pour les liens d'authentification */
+.auth-container {
+    font-size: 16px;
+}
+
+/* Style pour les liens (connexion et inscription) */
+.auth-link {
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    margin-left: 10px;
+    transition: background-color 0.3s ease;
+}
+
+/* Style du lien "Se connecter" */
+.login-link {
+    background-color: #5c6bc0;
+}
+
+.login-link:hover {
+    background-color: #3f51b5;
+}
+
+/* Style du lien "S'inscrire" */
+.register-link {
+    background-color: #4caf50;
+}
+
+.register-link:hover {
+    background-color: #388e3c;
+}
+
+/* Style général pour les sections de catégories */
+.main-content {
+    padding: 20px;
+}
+
+/* Style pour chaque catégorie */
+.category {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.category h2 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Subcategory styles */
+.subcategory {
+    border-top: 1px solid #ddd;
+    padding: 10px 0;
+    margin-top: 10px;
+}
+
+.subcategory-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.subcategory-desc {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.subcategory-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #999;
+    height: 20px; /* Placeholder height for spacing */
+}
+
+/* Section statistiques */
+.statistics {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.statistics h2 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.stats-category {
+    margin-bottom: 20px;
+}
+
+.stats-title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+.stats-info {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 0;
+    font-size: 14px;
+    color: #777;
+}
+
+.stats-item {
+    font-weight: bold;
+    color: #333;
+}
+
+.stats-value {
+    color: #555;
+    font-style: italic;
+}

@@ -1,0 +1,624 @@
+/* Déclaration de variables CSS pour une gestion plus simple des couleurs et espacements */
+:root {
+    --primary-color: #5c6bc0;
+    --primary-color-hover: #3f51b5;
+    --secondary-color: #4caf50;
+    --secondary-color-hover: #388e3c;
+    --background-color: #f4f4f4;
+    --text-color: #333;
+    --subtext-color: #555;
+    --light-gray: #ccc;
+    --border-radius: 8px;
+    --font-family: 'Poppins', sans-serif;
+    --font-size-base: 16px;
+    --transition-speed: 0.3s;
+}
+
+
+/* Conteneur principal de l'admin */
+/* Conteneur principal de l'admin */
+.admin-container {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Titres dans l'admin */
+.admin-container h1, .admin-container h2 {
+    color: #333;
+}
+
+/* Tableau des utilisateurs */
+.user-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.user-table th, .user-table td {
+    border: 1px solid #ddd;
+    padding: 0.5rem;
+    text-align: left;
+}
+
+.user-table th {
+    background-color: #f2f2f2;
+}
+
+/* Styles pour les noms des utilisateurs en fonction de leur rôle */
+.user-name-admin {
+    color: red;
+}
+
+.user-name-moderator {
+    color: blue;
+}
+
+.user-name-user {
+    color: black;
+}
+
+/* Boutons d'action */
+.action-buttons a {
+    margin-right: 0.5rem;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    color: #fff;
+    border-radius: 4px;
+}
+
+
+.admin-button {
+    background-color: #007bff;
+    width:150px;
+    display:inline-block;
+}
+
+.moderator-button {
+    background-color: #28a745;
+    width:150px;
+    display:inline-block;
+}
+
+.user-button {
+    background-color: #ffc107;
+    width:150px;
+    display:inline-block;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px; /* espace entre les boutons */
+}
+
+.delete-button {
+    background-color: #dc3545;
+    width: 150px;
+    display: inline-block;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+
+.edit-button {
+    background-color: #35dc59;
+    width: 150px;
+    display: inline-block;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+
+
+
+a.grayed-out   {
+    color: #aaa;
+    width:150px;
+    display:inline-block;
+}
+
+
+
+
+
+
+
+/* Reset du margin et padding de tous les éléments */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-family);
+}
+
+/* Enlève le soulignement de tous les liens */
+a {
+    text-decoration: none; /* Enlève le soulignement par défaut */
+}
+
+/* Enlève le soulignement du texte "Forum du BTS SIO" spécifiquement */
+.no-underline {
+    text-decoration: none;
+}
+
+/* Style général du corps */
+body {
+    background-color: var(--background-color);
+    font-size: var(--font-size-base);
+    color: var(--text-color);
+    line-height: 1.6; /* Pour aérer le texte */
+}
+
+
+
+/* Style de l'en-tête */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    color: white;
+    padding: 20px 30px; /* Un peu plus d'espace pour l'en-tête */
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 40px;
+    height: auto;
+    margin-right: 10px;
+}
+
+.site-name {
+    color: #f4f4f4;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.auth-container {
+    font-size: 1rem;
+}
+
+.auth-link {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-left: 10px;
+    transition: background-color var(--transition-speed) ease;
+}
+
+.login-link {
+    background-color: var(--primary-color);
+}
+
+.login-link:hover {
+    background-color: var(--primary-color-hover);
+}
+
+.register-link {
+    background-color: var(--secondary-color);
+}
+
+.register-link:hover {
+    background-color: var(--secondary-color-hover);
+}
+
+/* Style pour les sections de contenu principal */
+.main-content {
+    padding: 20px;
+    max-width: 1200px; /* Limiter la largeur pour plus de lisibilité */
+    margin: 0 auto; /* Centrer le contenu */
+}
+
+/* Style pour chaque catégorie */
+.category {
+    background-color: white;
+    border: 1px solid var(--light-gray);
+    margin-bottom: 20px;
+    padding: 25px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.category h2 {
+    font-size: 1.75rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: var(--text-color);
+}
+
+/* Style pour l'avatar */
+/* Avatar de l'utilisateur */
+/* Avatar de l'utilisateur */
+/* Conteneur de l'avatar et du texte de bienvenue */
+.user-info {
+    display: flex;
+    align-items: center; /* Aligner l'avatar et le texte */
+}
+
+/* Avatar de l'utilisateur */
+.avatar {
+    width: 30px; /* Taille de l'avatar */
+    height: 30px; /* Taille de l'avatar */
+    background-color: #3498db; /* Couleur de l'avatar */
+    border-radius: 50%; /* Forme ronde */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 16px; /* Taille de la lettre dans l'avatar */
+    font-weight: bold;
+    margin-right: 10px; /* Espacement entre l'avatar et le texte */
+}
+
+/* Texte de bienvenue */
+.auth-container p {
+    margin: 0;
+    line-height: 30px; /* Aligner verticalement avec l'avatar */
+}
+
+
+.user-avatar {
+    width: 30px; /* Taille de l'avatar */
+    height: 30px; /* Taille de l'avatar */
+    background-color: #3498db; /* Couleur de l'avatar */
+    border-radius: 50%; /* Forme ronde */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 16px; /* Taille de la lettre dans l'avatar */
+    font-weight: bold;
+    margin-right: 10px; /* Espacement entre l'avatar et le texte */
+}
+
+
+
+
+/* Styles des sous-catégories */
+.subcategory {
+    border-top: 1px solid var(--light-gray);
+    padding: 15px 0;
+    margin-top: 15px;
+    display:flex;
+    justify-content : space-between;
+    
+}
+.article-desc {
+    width: 95%;
+}
+
+.article-count {
+    width: 100px; /* Largeur fixe pour le nombre de réponses */
+    text-align: center; /* Centrer le texte (le nombre de réponses) */
+    margin-right: 10px; /* Marge droite pour espacer si besoin */
+    display: flex;
+    flex-direction: column; /* Met les éléments (nombre et texte) en colonne */
+    justify-content: center; /* Aligne verticalement le contenu au centre */
+    align-items: center; /* Centrer horizontalement le contenu */
+}
+
+.article-membre {
+    width: 150px; /* Largeur fixe pour l'info membre */
+    text-align: left; /* Aligne les informations de l'auteur et la date à gauche */
+}
+
+
+
+
+.subcategory-title {
+    font-size: 1.125rem;
+    font-weight: bold;
+    color: var(--subtext-color);
+    margin-bottom: 5px;
+}
+
+
+
+.subcategory-desc {
+    font-size: 1rem;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+.subcategory-info {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.875rem;
+    color: #999;
+    height: 20px;
+}
+
+/* Section des statistiques */
+.statistics {
+    background-color: white;
+    border: 1px solid var(--light-gray);
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.statistics h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--text-color);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Style des formulaires */
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: var(--subtext-color);
+}
+
+.form-group input, textarea, select, button {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    border: 1px solid var(--light-gray);
+    border-radius: 5px;
+    transition: border-color var(--transition-speed);
+}
+
+.form-group input:focus {
+    border-color: var(--primary-color);
+}
+
+/* Bouton de soumission */
+.submit-button {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    color: white;
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color var(--transition-speed);
+}
+
+.submit-button:hover {
+    background-color: var(--primary-color-hover);
+}
+
+/* Formulaires de connexion et inscription */
+.login-form,
+.signup-form {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid var(--light-gray);
+    border-radius: var(--border-radius);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.login-form h2,
+.signup-form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: var(--text-color);
+}
+
+.signup-link {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.signup-link p {
+    font-size: 0.875rem;
+    color: var(--subtext-color);
+}
+
+.signup-link a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: bold;
+    transition: color var(--transition-speed);
+}
+
+.signup-link a:hover {
+    color: var(--secondary-color-hover);
+}
+
+/* Liens de rubrique */
+.rubrique-link {
+    text-decoration: none;
+    color: var(--primary-color);
+}
+
+
+
+.rubrique-link:hover {
+    color: var(--primary-color-hover);
+}
+
+/* Amélioration de l'affichage des réponses dans un article */
+.response {
+    background-color: #fafafa;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 5px solid var(--primary-color);
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Styles spécifiques à la page article.php */
+
+/* Section article */
+.article-section {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Titre de l'article */
+.article-section h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+/* Détails de l'article */
+.article-section p {
+    font-size: 1rem;
+    color: var(--subtext-color);
+    margin-bottom: 20px;
+}
+
+/* Style du bouton "Répondre" */
+.reply-button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: white;
+    background-color: var(--secondary-color);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color var(--transition-speed);
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.reply-button:hover {
+    background-color: var(--secondary-color-hover);
+}
+
+/* Formulaire de réponse */
+.reply-form {
+    display: none;
+    background-color: #fafafa;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.reply-form h3 {
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
+.reply-form textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    border: 1px solid var(--light-gray);
+    border-radius: 5px;
+    margin-bottom: 15px;
+    resize: vertical;
+}
+
+.reply-form button {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    color: white;
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color var(--transition-speed);
+}
+
+.reply-form button:hover {
+    background-color: var(--primary-color-hover);
+}
+
+/* Style des réponses */
+.response {
+    background-color: #fafafa;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 5px solid var(--primary-color);
+    border-radius: var(--border-radius);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.response p {
+    margin-bottom: 10px;
+}
+
+.response strong {
+    color: var(--primary-color);
+}
+
+/* Style pour centrer le texte dans le div charte-link */
+.charte-link {
+    text-align: center; /* Centre le texte horizontalement */
+    margin-top: 20px; /* Un peu d'espace au-dessus */
+    margin-bottom: 20px; /* Un peu d'espace en dessous */
+}
+
+.charte-link a {
+    color: #007bff; /* Couleur bleue pour le lien */
+    text-decoration: none; /* Supprime le soulignement */
+    font-weight: bold; /* Rendre le texte du lien en gras */
+}
+
+.charte-link a:hover {
+    color: #0056b3; /* Couleur bleue plus foncée au survol */
+    text-decoration: underline; /* Ajouter un soulignement au survol */
+}
+
+
+.response-time {
+    font-size: 0.875rem;
+    color: #777;
+}
+
+
+.response p {
+    margin-bottom: 10px;
+}
+
+.response strong {
+    color: var(--primary-color);
+}
+
+.response-time {
+    font-size: 0.875rem;
+    color: #777;
+}
+
+.ajouter {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color var(--transition-speed) ease;
+}
+
+.stats2Colonnes {
+    display:flex;
+    justify-content : space-around;
+}
+
